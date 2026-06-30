@@ -1,0 +1,26 @@
+body {
+    max-width: 100vw;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+article {
+    display: flex;
+    flex-direction: row; /* Conteúdo em linha */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid #183C63;
+    margin: 16px;
+    gap: 16px;
+    padding: 16px;
+    flex: 1 1 100%; /* Cada card ocupa 100% da largura */
+}
+
+/* Exemplo usando align-self no botão */
+button {
+    align-self: flex-end;
+}
